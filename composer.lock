@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e38fd8f7141573d050af41ae0ab27cab",
+    "content-hash": "ab1b0da0149b87eca935d1a7decbf4b6",
     "packages": [
         {
             "name": "bamarni/composer-bin-plugin",
@@ -68,16 +68,16 @@
     "packages-dev": [
         {
             "name": "nextcloud/ocp",
-            "version": "dev-master",
+            "version": "dev-stable35",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nextcloud-deps/ocp.git",
-                "reference": "072af5d1a7ae5a509cf2bb9fe64e507f8b11f63a"
+                "reference": "5d39112283e4187f56631b7f9ef2ad07b6cee3b1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nextcloud-deps/ocp/zipball/072af5d1a7ae5a509cf2bb9fe64e507f8b11f63a",
-                "reference": "072af5d1a7ae5a509cf2bb9fe64e507f8b11f63a",
+                "url": "https://api.github.com/repos/nextcloud-deps/ocp/zipball/5d39112283e4187f56631b7f9ef2ad07b6cee3b1",
+                "reference": "5d39112283e4187f56631b7f9ef2ad07b6cee3b1",
                 "shasum": ""
             },
             "require": {
@@ -92,11 +92,10 @@
                 "symfony/polyfill-php85": "^1.41",
                 "symfony/polyfill-php86": "^1.41"
             },
-            "default-branch": true,
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "36.0.0-dev"
+                    "dev-stable35": "35.0.0-dev"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -116,10 +115,10 @@
             "description": "Composer package containing Nextcloud's public OCP API and the unstable NCU API",
             "support": {
                 "issues": "https://github.com/nextcloud-deps/ocp/issues",
-                "source": "https://github.com/nextcloud-deps/ocp/tree/master"
+                "source": "https://github.com/nextcloud-deps/ocp/tree/stable35"
             },
-            "time": "2026-12-17T03:50:18+00:00",
-            "published-time": "2026-12-17T03:50:24+00:00"
+            "time": "2026-12-23T03:56:57+00:00",
+            "published-time": "2026-12-23T03:57:03+00:00"
         },
         {
             "name": "psalm/phar",
